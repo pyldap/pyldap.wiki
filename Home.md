@@ -2,6 +2,14 @@ For usage, see the python-ldap page: http://www.python-ldap.org
 
 ## Developer notes
 
-The command to import the upstream repository to a "cvs" branch is:
+### Workflow
+
+- The `cvs` branch contains only python-ldap code.
+- The `master` branch has the Python3 port, is tested automatically
+- Pull requests are preferably made from branches in personal forks
+
+### Importing CVS
+
+The command to pull the upstream repository to a local "cvs" branch is:
 
     git cvsimport -v -d:pserver:anonymous@python-ldap.cvs.sourceforge.net:/cvsroot/python-ldap -o cvs python-ldap
